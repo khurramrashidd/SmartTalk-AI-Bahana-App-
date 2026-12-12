@@ -1,5 +1,8 @@
 # SmartTalk AI 🤖💬
 
+**Live demo:** https://smarttalk-ai-bahana-app.onrender.com (free Render plan, so the first load can take about a minute)
+
+
 **SmartTalk AI** is a fun, AI-powered web application designed to help you craft the perfect message for any situation. Whether you need a professional excuse for your boss, a witty comeback for a friend, or a polite decline, SmartTalk AI generates it instantly using Google's Gemini technology.
 
 🚀 **[Live Demo: Click here to try the App](https://smarttalk-ai-bahana-app.onrender.com)**
